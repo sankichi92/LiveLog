@@ -29,7 +29,7 @@
     "@types/node": "^26.6.6",
     "@types/rails__activestorage": "^8.0.2",
     "@types/rails__ujs": "^6.0.1",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2"
